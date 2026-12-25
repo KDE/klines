@@ -36,7 +36,6 @@ find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS
     Config
     Crash
     WidgetsAddons
-    Config
     DBusAddons
     I18n
     ConfigWidgets
