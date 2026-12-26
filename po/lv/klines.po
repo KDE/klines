@@ -4,13 +4,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2007, 2009.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: klines\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-17 01:02+0000\n"
-"PO-Revision-Date: 2024-10-02 11:34+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -79,7 +80,7 @@ msgstr "Rezultāts: %1"
 #: klines.cpp:124 klines.cpp:132
 #, kde-format
 msgid "High Scores"
-msgstr "Augstākie rezultāti"
+msgstr "Labākie rezultāti"
 
 #. i18n: ectx: label, entry (ShowNext), group (Game)
 #: klines.kcfg:9
@@ -113,7 +114,7 @@ msgstr "Kolor Lines"
 #: main.cpp:49
 #, kde-format
 msgid "Kolor Lines - a little game about balls and how to get rid of them"
-msgstr "„Kolor Lines“ — vienkārša bumbu kārtošanas rindā spēle"
+msgstr "„Kolor Lines“ — neliela spēle par bumbām un to, kā no tām atbrīvoties"
 
 #: main.cpp:51
 #, kde-format
