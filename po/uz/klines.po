@@ -146,7 +146,7 @@ msgstr "Dmitry Suzdalev"
 #: main.cpp:56
 #, kde-format
 msgid "Rewrite to use QGraphicsView. Current maintainer"
-msgstr "QGraphicsViewʼdan foydalaniş uçun qayta yozilgan. Joriy taʼminotçi"
+msgstr "QGraphicsViewdan foydalaniş uçun qayta yozilgan. Joriy taʼminotçi"
 
 #: main.cpp:57
 #, kde-format
