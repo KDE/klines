@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2026-05-02 19:42+0300\n"
+"PO-Revision-Date: 2026-12-29 23:54+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -47,25 +47,25 @@ msgstr "Sonrakini göster"
 #, kde-format
 msgctxt "@action"
 msgid "Move Left"
-msgstr "Sola Taşı"
+msgstr "Sola Git"
 
 #: klines.cpp:87
 #, kde-format
 msgctxt "@action"
 msgid "Move Right"
-msgstr "Sağa Taşı"
+msgstr "Sağa Git"
 
 #: klines.cpp:92
 #, kde-format
 msgctxt "@action"
 msgid "Move Up"
-msgstr "Yukarı Taşı"
+msgstr "Yukarı Git"
 
 #: klines.cpp:97
 #, kde-format
 msgctxt "@action"
 msgid "Move Down"
-msgstr "Aşağı Taşı"
+msgstr "Aşağı Git"
 
 #: klines.cpp:102
 #, kde-format
@@ -110,12 +110,12 @@ msgstr "Gezinti"
 #: main.cpp:48
 #, kde-format
 msgid "Kolor Lines"
-msgstr "Renkli Çizgiler"
+msgstr "Kolor Lines"
 
 #: main.cpp:49
 #, kde-format
 msgid "Kolor Lines - a little game about balls and how to get rid of them"
-msgstr "Renkli Çizgiler — Renkli toplarla oynanan zevkli bir oyun"
+msgstr "Kolor Lines— Renkli toplarla oynanan zevkli bir oyun"
 
 #: main.cpp:51
 #, kde-format
