@@ -1,0 +1,708 @@
+<?xml version="1.0" ?>
+<!--IMPORTANT: please note that'do not change this!' notice does not apply to translators -->
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd" [
+  <!ENTITY % Turkish "INCLUDE"
+> <!-- change language only here -->
+  <!ENTITY % addindex "IGNORE"
+> <!-- do not change this! -->
+]>
+
+<book id="klines" lang="&language;"
+> <!-- do not change this! -->
+<bookinfo>
+	<title
+>&kolorlines; El Kitabı</title
+> <!-- This is the title of the docbook. Leave as is unless change is necessary.-->
+<!-- List of immidiate authors begins here. -->
+<!--INPORTANT! - All other contributors: [to be determined] -->
+<authorgroup>
+<author
+><firstname
+>Roman</firstname
+><surname
+>Razilov</surname
+> <affiliation
+><address
+>&Roman.Razilov.mail;</address
+></affiliation>
+</author>
+<author
+><firstname
+>Roman</firstname
+><surname
+>Merzlyakov</surname
+> <affiliation
+><address
+>&Roman.Merzlyakov.mail;</address
+></affiliation>
+</author>
+<author
+><firstname
+>Eugene</firstname
+><surname
+>Trounev</surname
+> <affiliation
+><address
+><email
+>eugene.trounev@gmail.com</email
+></address
+></affiliation>
+</author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2000</year>
+<year
+>2001</year>
+<holder
+>&Roman.Razilov;,</holder>
+<holder
+>&Roman.Merzlyakov;</holder>
+</copyright>
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>2021‒07‒11</date>
+<releaseinfo
+>1.6 (KDE Gear 21.04)</releaseinfo>
+
+<!--Short description of this document. Do not change unless necessary!-->
+<abstract>
+	<para
+>Bu belge, &kolorlines; oyununun 1.6 sürümünü açıklar</para>
+</abstract>
+
+<!--List of relevant keywords-->
+<keywordset>
+	<keyword
+>KDE</keyword
+> <!-- do not change this! -->
+	<keyword
+>kde oyunları</keyword
+> <!-- do not change this! -->
+	<keyword
+>oyun</keyword
+> <!-- do not change this! -->
+	<keyword
+>Renkli Çizgiler</keyword
+><!--Application name goes here-->
+<!-- Game genre. Use as many as necessary. Available game types are: Arcade, Board, Card, Dice, Toys, Logic, Strategy.-->
+	<keyword
+>yarış</keyword>
+	<keyword
+>renkli çizgiler</keyword>
+	<keyword
+>renk</keyword>
+	<keyword
+>renkler</keyword>
+<!--Number of possible players. It can be: One, Two,..., Multiplayer-->
+	<keyword
+>tek oyunculu</keyword>
+</keywordset>
+</bookinfo>
+<!--Content begins here: -->
+<chapter id="introduction"
+><title
+>Giriş</title
+> <!-- do not change this! -->
+	<note
+><title
+>Oyun türü:</title
+><para
+>Atari</para
+></note
+><!-- Game genre. Use as many as necessary. Available game types are: Arcade, Board, Card, Dice, Toys, Logic, Strategy.-->
+	<note
+><title
+>Olası oyuncu sayısı:</title
+><para
+>Bir</para
+></note
+><!--Number of possible players. It can be: One, Two,..., Multiplayer-->
+	<para
+>&kolorlines;, &kde; tarafından yapılmış, basit ama çok bağımlılık yaratan tek oyunculu bir oyundur. &kolorlines;, 1992’de Olga Demina, Igor Ivkin ve Gennady Denisov tarafından <application
+>DOS</application
+> için yazılan ünlü <application
+>Color Lines</application
+> oyunundan esinlenmiştir.</para>
+	<para
+>&kolorlines; oyununun amacı oldukça basittir. Oyuncu, renkli bilyeleri oyun tahtasında hareket ettirerek onları aynı renkte beşli çizgiler hâlinde toplamalıdır. Çizgi tamamlandığında tahtadan kaldırılır ve değerli yer boşalır. Aynı zamanda her hamleden sonra üçer üçer yeni bilyeler gelerek oyun tahtasını doldurur.</para>
+	<para
+>&kolorlines; kazanılamaz ve yalnızca yüksek puan almak için oynanır. Tüm oyun tahtası bilyelerle dolduğunda oyun biter.</para>
+</chapter>
+
+<chapter id="howto"
+><title
+>Nasıl Oynanır</title
+> <!-- do not change this! -->
+<!--IMPORTANT: If the game has no defined objective, please remove the below line.-->
+	<note
+><title
+>Hedef:</title
+><para
+>Renkli bilyeleri oyun tahtasında hareket ettirerek onları aynı renkte beşli çizgiler hâlinde toplayın.</para
+></note
+><!--Describe the objective of the game.-->
+<!--How to play description. Don't be to specific on rules as they have a separate section in this document-->
+	<para
+>&kolorlines; başladığında karşınıza 81 kareye bölünmüş (9×9 karelik) oyun tahtası gelir ve tahtada hemen üç yeni renkli bilye belirir. Bilyeleri hücreden hücreye taşıyarak aynı renkten çizgiler oluşturmak için farenizi kullanın. Ancak her hamlenizden sonra bilgisayar tahtaya üç bilye daha bırakır. Tahtanın dolmasını önlemek için bilyeleri 5 veya daha çok bilyelik çizgiler hâlinde toplamalısınız. Böyle bir çizgi tamamlandığında bilyeler alandan kaldırılır ve puanınız artar.</para>
+	<note
+><title
+>Not:</title
+><para
+>Bir çizgi kaldırıldıktan sonra alana yeni bilye eklenmez. Bunun yerine, yeni bir bilye üçlüsü eklenmeden önce bir hamleyle daha ödüllendirilirsiniz.</para
+></note>
+	<para
+>Puandaki artış yalnızca silinen bilye sayısına bağlıdır.</para>
+	<note
+><title
+>Not:</title
+><para
+><guimenuitem
+>Sonrakini göster</guimenuitem
+> özelliği etkinken oynuyorsanız puan artışı, <guimenuitem
+>Sonrakini göster</guimenuitem
+> özelliğinin devre dışı olduğu duruma göre daha az olur.</para
+></note>
+	<para
+>&kolorlines; kazanılamaz ve yalnızca yüksek puan almak için oynanır. Tüm oyun tahtası bilyelerle dolduğunda oyun biter.</para>
+</chapter>
+
+<chapter id="rules_and_tips"
+><title
+>Oyun Kuralları, Stratejileri, İpuçları</title
+> <!-- do not change this! -->
+	<!--This section has to do with game rules. Please give a detailed description of those using lists or paragraphs.-->
+	<sect1 id="rules">
+		<title
+>Oyun Kuralları</title>
+			<itemizedlist>
+				<listitem
+><para
+>Oyuncunun her hamlesinden sonra oyun, tahtaya üç bilye daha ekler.</para
+></listitem>
+				<listitem
+><para
+>Tahtada yer açmak için oyuncu, aynı renkteki bilyeleri beş veya daha çok bilyelik kesintisiz yatay, dikey veya çapraz bir çizgide toplamalıdır.</para
+></listitem>
+				<listitem
+><para
+>Hamleyi başlatmak için kaynak bilyeye tıklayarak onu seçin, ardından hamleyi tamamlamak için hedef kareye tıklayın.</para
+></listitem>
+				<listitem
+><para
+>Bir bilye yalnızca boş olan ve başka bir bilye tarafından kaplanmayan karelere taşınabilir.</para
+></listitem>
+				<listitem
+><para
+>Aynı biçimde, söz konusu kareye serbestçe erişilebilmelidir.</para
+></listitem>
+				<listitem
+><para
+>Kareye giden yolu kapatan başka bilye yoksa kareye serbestçe erişilebilir.</para
+></listitem>
+				<listitem
+><para
+>Yolun herhangi bir bölümünde bir bilye varsa yol kapalı sayılır.</para
+></listitem>
+			</itemizedlist>
+			<note
+><title
+>Not:</title
+><para
+>&kolorlines; oyununda yol, oyun tarafından kendiliğinden hesaplanır. Hedef hücreye olanaklı (açık) bir yol yoksa dostça bir bildirim görüntülenir.</para
+></note>
+			<itemizedlist>
+				<listitem
+><para
+>Bir bilyeyi, yolu kapalı olan istenen bir hücreye aktarabilmek için oyuncu önce yolu temizlemelidir.</para
+></listitem>
+				<listitem
+><para
+>Yolu temizlemek için oyuncunun, yolu kapatan tüm bilyeleri yoldan çekerek yolu açması yeterlidir.</para
+></listitem>
+				<listitem
+><para
+>Oyun tahtasından kaldırılan her bilye çizgisi için puan verilir.</para
+></listitem>
+			</itemizedlist>
+			<note
+><title
+>Not:</title
+><para
+><guimenuitem
+>Sonrakini göster</guimenuitem
+> özelliği etkinken oynuyorsanız puan artışı, <guimenuitem
+>Sonrakini göster</guimenuitem
+> özelliğinin devre dışı olduğu duruma göre daha az olur.</para
+></note>
+	</sect1>
+	<sect1 id="strategies">
+		<title
+>Stratejiler ve İpuçları</title>
+			<itemizedlist>
+				<listitem
+><para
+>Alana bırakılacak sonraki üç bilyeyi gösteren çubuğu (<guimenuitem
+>Sonrakini göster</guimenuitem
+> özelliği devre dışı değilse) yakından izleyin. Çoğu zaman sağladığı bilgi işinize yarayacaktır.</para
+></listitem>
+				<listitem
+><para
+>Oyun tahtasının en az yarısını boş tutmaya çalışın. Bilyelerin yığılmasına izin vermek neredeyse kesinlikle kayba yol açar.</para
+></listitem>
+				<listitem
+><para
+>Oyununuzu kolaylaştırmak için her zaman aynı bilyelerden oluşan birden çok çizgiyi kaldırılmaya hazır tutun. Bunu, her seferinde tek bir çizgiye odaklanmak yerine olanaklı olan her yerde aynı bilyelerden ardışık çizgiler oluşturarak başarabilirsiniz.</para
+></listitem>
+				<listitem
+><para
+>Oyun tahtasında her zaman üçten çok neredeyse tamamlanmış çizgi bulundurmaya çalışın. Neredeyse tamamlanmış, aynı bilyeden dört tane içerdikleri ve tamamlanmalarına yalnızca bir bilye kaldığı anlamına gelir.</para
+></listitem>
+			</itemizedlist>
+			<note
+><title
+>Örnek:</title
+><para
+>Neredeyse tamamlanmış bir çizginiz varsa ve ona giden yol birden başka bir bilyeyle kapanırsa o bilyeyi öylece çekmeyin. Çekilen bilyeyle sürdürebileceğiniz, aynı türden bir bilye dizisi bulmaya çalışın. Böyle bir dizi varsa ve erişilebiliyorsa yolu kapatan bilyeyi oraya taşıyın.</para
+></note>
+	</sect1>
+</chapter>
+
+<chapter id="interface"
+><title
+>Arayüze Genel Bakış</title
+> <!-- do not change this! -->
+<!-- This section has to do with menubar. Describe every single entry in order. Use <variablelist
+> and <varlistentry
+>. Split the chapter into sections using <sect1(2,3)
+> for better viewing.-->
+<sect1 id="klines-mainwindow">
+<title
+>Ana &kolorlines; Penceresi</title>
+<screenshot>
+				<screeninfo
+>&kolorlines; ekran görüntüsü</screeninfo>
+				<mediaobject>
+					<imageobject>
+						<imagedata fileref="gamescreen.png" format="PNG"/>
+					</imageobject>
+					<textobject
+><phrase
+>Ekran Görüntüsü</phrase
+></textobject>
+				</mediaobject>
+			</screenshot>
+<para
+>Oyun penceresinin en üstünde menü çubuğu ve araç çubuğu bulunur. Ekranın ortasında, bilyelerle dolu ve oyun tahtası denilen büyük kare bir alan vardır. Sağ tarafta, alana bırakılacak sonraki üç bilyeyi gösteren bir çubuk (<guimenuitem
+>Sonrakini göster</guimenuitem
+> özelliği devre dışı değilse) bulunur. Oyun alanının altında durum çubuğu vardır.</para>
+</sect1>
+<sect1 id="menu-items">
+	<title
+>Menü Ögeleri</title>
+	<variablelist>
+		<varlistentry id="menu-game-new">
+			<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>N</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Oyun</guimenu
+> <guimenuitem
+>Yeni</guimenuitem
+> </menuchoice
+></term>
+			<listitem
+><para
+><action
+>Yeni bir oyun başlatır.</action
+></para
+></listitem>
+		</varlistentry>
+		<varlistentry id="menu-game-end">
+			<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&End;</keycombo
+></shortcut
+> <guimenu
+>Oyun</guimenu
+> <guimenuitem
+>Oyunu Bitir</guimenuitem
+> </menuchoice
+></term>
+			<listitem
+><para
+><action
+>Çalışan bir oyunu sonlandırır.</action
+></para
+></listitem>
+		</varlistentry>
+		<varlistentry id="menu-game-highscore">
+			<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>H</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Oyun</guimenu
+> <guimenuitem
+>Yüksek Puanları Göster…</guimenuitem
+> </menuchoice
+></term>
+			<listitem
+><para
+><action
+>Yüksek puanlar tablosunu görüntüler.</action
+></para
+></listitem>
+		</varlistentry>
+		<varlistentry>
+			<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>Q</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Oyun</guimenu
+> <guimenuitem
+>Çık</guimenuitem
+> </menuchoice
+></term>
+			<listitem
+><para
+>&kolorlines; uygulamasından <action
+>çıkar</action
+></para
+></listitem>
+		</varlistentry>
+
+		<varlistentry id="menu-move-undo">
+			<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>Z</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Hamle</guimenu
+> <guimenuitem
+>Geri Al</guimenuitem
+> </menuchoice
+></term>
+			<listitem
+><para
+><action
+>Son hamleyi geri alır.</action
+></para
+></listitem>
+		</varlistentry>
+		<varlistentry  id="menu-move-endturn">
+			<term
+><menuchoice
+><guimenu
+>Hamle</guimenu
+><guimenuitem
+>Sırayı Bitir</guimenuitem
+> </menuchoice
+></term>
+			<listitem
+><para
+>Hamlenizi atlar; siz hiçbir bilyeyi hareket ettirmeden sonraki bilyeleri hemen oynatır.</para
+></listitem>
+		</varlistentry>
+
+		<varlistentry id="menu-navigation-left">
+			<term
+><menuchoice
+><shortcut
+>&Left;</shortcut
+> <guimenu
+>Dolaşım</guimenu
+> <guimenuitem
+>Sola Git</guimenuitem
+> </menuchoice
+></term>
+			<listitem
+><para
+><action
+>Bu eylem, seçim imlecini sola götürür.</action
+></para
+></listitem>
+		</varlistentry>
+		<varlistentry id="menu-navigation-right">
+			<term
+><menuchoice
+><shortcut
+>&Right;</shortcut
+> <guimenu
+>Dolaşım</guimenu
+> <guimenuitem
+>Sağa Git</guimenuitem
+> </menuchoice
+></term>
+			<listitem
+><para
+><action
+>Bu eylem, seçim imlecini sağa götürür.</action
+></para
+></listitem>
+		</varlistentry>
+		<varlistentry id="menu-navigation-up">
+			<term
+><menuchoice
+><shortcut
+>&Up;</shortcut
+> <guimenu
+>Dolaşım</guimenu
+> <guimenuitem
+>Yukarı Git</guimenuitem
+> </menuchoice
+></term>
+			<listitem
+><para
+><action
+>Bu eylem, seçim imlecini yukarı götürür.</action
+></para
+></listitem>
+		</varlistentry>
+		<varlistentry id="menu-navigation-down">
+			<term
+><menuchoice
+><shortcut
+>&Down;</shortcut
+> <guimenu
+>Dolaşım</guimenu
+> <guimenuitem
+>Aşağı Git</guimenuitem
+> </menuchoice
+></term>
+			<listitem
+><para
+><action
+>Bu eylem, seçim imlecini aşağı götürür.</action
+></para
+></listitem>
+		</varlistentry>
+		<varlistentry id="menu-navigation-select">
+			<term
+><menuchoice
+><shortcut
+>&Space;</shortcut
+> <guimenu
+>Dolaşım</guimenu
+> <guimenuitem
+>Seç</guimenuitem
+> </menuchoice
+></term>
+			<listitem
+><para
+><action
+>Bu eylem, o anda imlecin altında bulunan ögeyi seçer.</action
+></para
+></listitem>
+		</varlistentry>
+
+		<varlistentry id="menu-settings-shownext">
+			<term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>Sonrakini Göster</guimenuitem
+> </menuchoice
+></term>
+			<listitem
+><para
+><action
+>Sonraki bilyelerle ilgili bilgiyi açar veya kapatır.</action
+></para
+></listitem>
+		</varlistentry>
+	</variablelist>
+
+<para
+>Bunlara ek olarak &kolorlines;, ortak &kde; <guimenu
+>Ayarlar</guimenu
+> ve <guimenu
+>Yardım</guimenu
+> menü ögelerini içerir; daha fazla bilgi için &kde; Temelleri’nin <ulink url="help:/fundamentals/menus.html#menus-settings"
+>Ayarlar Menüsü</ulink
+> ve <ulink url="help:/fundamentals/menus.html#menus-help"
+>Yardım Menüsü</ulink
+> bölümlerini okuyun. </para>
+
+</sect1>
+</chapter>
+
+<chapter id="faq"
+><title
+>Sıkça Sorulan Sorular</title
+> <!-- do not change this! -->
+<!--This chapter is for frequently asked questions. Please use <qandaset
+> <qandaentry
+> only!-->
+<qandaset>
+<!--Following is a standard list of FAQ questions.-->
+<qandaentry>
+ <question
+><para
+>Bu oyunun görünümünü değiştirmek istiyorum. Yapabilir miyim? </para
+></question>
+ <answer
+><para
+>Evet. &kolorlines; görsel temasını değiştirmek için <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>&kolorlines; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> menü ögesini kullanabilirsiniz.</para
+></answer>
+</qandaentry>
+<qandaentry>
+ <question
+><para
+>Şu anda hiçbir hamle yapmak istemiyorum. Bir sırayı atlayabilir miyim? </para
+></question>
+ <answer
+><para
+>Evet. Bir sırayı atlamak için bir <link linkend="menu-move-endturn"
+>klavye kısayolu</link
+> veya bir <link linkend="menu-move-endturn"
+>menü çubuğu</link
+> seçeneği kullanabilirsiniz.</para
+></answer>
+</qandaentry>
+<qandaentry>
+ <question
+><para
+>Oyunu oynamak için klavyeyi kullanabilir miyim? </para
+></question>
+ <answer
+><para
+>Evet. Bilyeleri seçmek ve yerleştirmek için imleç düğmelerini ve &Space; düğmesini kullanabilirsiniz.</para
+></answer>
+</qandaentry>
+<qandaentry>
+ <question
+><para
+>Burada ne yapacağımı bulamıyorum! İpucu var mı? </para
+></question>
+ <answer
+><para
+>Hayır. &kolorlines; oyununda <quote
+>İpucu</quote
+> özelliği yoktur.</para
+></answer>
+</qandaentry>
+<qandaentry>
+ <question
+><para
+>Oyundan şimdi çıkmak zorundayım; ancak henüz bitirmedim. İlerlememi kaydedebilir miyim?</para
+></question>
+  <answer
+><para
+>&kolorlines; oyununda şu anda <quote
+>Kaydet</quote
+> özelliği yoktur.</para
+></answer>
+</qandaentry>
+</qandaset>
+</chapter>
+
+<chapter id="configuration"
+><title
+>Oyun Yapılandırması</title
+> <!-- do not change this! -->
+  <para
+>&kolorlines; yapılandırma iletişim kutusu, &kolorlines; görsel temalarını seçmenizi sağlar.</para>
+  <para
+>Yeni bir tema seçmek için seçim listesinden temayı seçin. Listedeki her öge, tema adına bırakılmış küçük bir ön izleme gösterir. Bir seçim hemen uygulanır.</para>
+  <para
+>Seçtiğiniz temadan memnun olduğunuzda bu iletişim kutusunun alt bölümündeki <guibutton
+>Kapat</guibutton
+> düğmesine tıklayabilirsiniz.</para>
+</chapter>
+
+<chapter id="credits"
+><title
+>Emeği Geçenler ve Lisans</title
+> <!-- do not change this! -->
+<!--This chapter is for credits and licenses.-->
+
+<para
+>&kolorlines;</para>
+
+<para
+>Program telif hakkı 2000 &Roman.Merzlyakov; &Roman.Merzlyakov.mail;</para>
+<para
+>Katkıcılar:</para>
+<itemizedlist>
+<listitem
+><para
+>&Roman.Razilov; &Roman.Razilov.mail; Yeniden tasarım, grafik, canlandırma, kısmi yeniden yazım. Sınama ve tartışmalar için eşim Larissa Juschkin’e özel teşekkürler.</para>
+</listitem>
+
+</itemizedlist>
+
+<para
+>Belgelendirme telif hakkı 2001 &Roman.Razilov; &Roman.Razilov.mail;</para>
+
+<!-- !!!do not change ANYTHING after this line!!!! -->
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </chapter>
+
+&documentation.index;
+</book>
+<!--
+Local Variables:
+mode: sgml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-omittag:t
+sgml-shorttag:t
+sgml-namecase-general:t
+sgml-always-quote-attributes:t
+sgml-indent-step:0
+sgml-indent-data:nil
+sgml-parent-document:nil
+sgml-exposed-tags:nil
+sgml-local-catalogs:nil
+sgml-local-ecat-files:nil
+End:
+-->
